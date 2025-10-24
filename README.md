@@ -1,1 +1,10 @@
-[![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/NwRY1vBU)
+This project is a simple shell made for my Operating Systems lab.  
+It supports basic commands, pipes, redirections, background jobs, and built-in commands like `cd`, `pwd`, and `exit`.
+
+## How to Run
+```bash
+make
+./myshell
+
+## How to Run Tests
+make test
